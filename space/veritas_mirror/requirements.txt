@@ -8,7 +8,7 @@
 # Pinned to the versions this demo was validated against.
 torch==2.2.2
 torchaudio==2.2.2
-transformers==4.40.0
+transformers==5.25.0
 
 # SPARC acoustic-to-articulatory inversion (Cho et al.). Pulls torchcrepe/penn;
 # we run with use_penn=False so the (optionally broken) penn/torbi path is never
