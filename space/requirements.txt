@@ -2,7 +2,7 @@
 
 torch>=2.5.0
 torchaudio>=2.5.0
-transformers>=4.45.0
+transformers>=5.25.0
 gradio>=5.30.0
 librosa>=0.10.2
 soundfile>=0.12.1
