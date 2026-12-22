@@ -11,7 +11,7 @@ scipy>=1.13.0
 # Pinned EXACTLY: the references/*.pkl PCA-64 bundles were created with
 # scikit-learn 1.4.2. sklearn pickles are version-fragile -- a newer
 # minor (e.g. 1.6+) can fail to unpickle or silently mis-transform.
-scikit-learn==1.4.2
+scikit-learn==1.5.0
 fastdtw==0.3.4
 matplotlib>=3.8.0
 # Hub-download fallback in app.py when the LFS-tracked pkls are absent.
