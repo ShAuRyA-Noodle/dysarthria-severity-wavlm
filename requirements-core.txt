@@ -1,7 +1,7 @@
 # Core analysis stack — ATD computation, baselines, stats, figures.
 # This is the minimal set needed to run reproduce_all.py and the
 # numeric pipeline (no LLM clinical reports, no Gradio demo).
-torch==2.2.2
+torch==2.12.1+cpu
 torchaudio==2.2.2
 transformers==4.40.0
 librosa==0.10.2
